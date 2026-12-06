@@ -5,14 +5,7 @@
 <!-- ───────────────  CUSTOM ANIMATED HERO  ─────────────── -->
 <p align="center">
   <a href="https://github.com/Alexxfromgit">
-    <img src="./assets/hero-banner.svg" alt="Alexander — Software Engineer" width="100%" />
-  </a>
-</p>
-
-<!-- ───────────────  ANIMATED TAGLINE  ─────────────── -->
-<p align="center">
-  <a href="https://github.com/Alexxfromgit">
-    <img src="https://readme-typing-svg.demolab.com?font=Major+Mono+Display&weight=600&size=20&duration=2800&pause=900&color=C41E3A&center=true&vCenter=true&width=720&lines=software+engineer+in+test;cross-platform+apps+%E2%97%86+.net+%E2%97%86+swift+%E2%97%86+kotlin;test+frameworks+for+mobile%2C+desktop+%26+apis;automate+it+once+%E2%80%94+never+again" alt="typing tagline" />
+    <img src="./assets/hero-banner.svg" alt="亚历山大大帝 — Alexxfromgit" width="100%" />
   </a>
 </p>
 
@@ -24,20 +17,88 @@
   <img src="https://img.shields.io/badge/UGANDA-%E2%9C%BF-8b0010?style=for-the-badge&logoColor=c8c0b8" alt="Uganda" />
 </p>
 
+<h2 id="open-source">&nbsp;✦&nbsp;&nbsp;Open&nbsp;Source</h2>
+
+<table>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/EmmaSpace"><img src="./assets/projects/emmaspace-card.svg" alt="Emma Space — fast disk-space analyzer with NTFS MFT scanning, treemap, duplicates and snapshots · Windows, macOS, Linux · C++20, .NET 10, Avalonia" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/EmmaSpace"><img src="./assets/projects/emmaspace-cover.jpg" alt="Emma Space cover image" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/Ferry"><img src="./assets/projects/ferry-cover.jpg" alt="Ferry cover image" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/Ferry"><img src="./assets/projects/ferry-card.svg" alt="Ferry — peer-to-peer file and folder transfer, encrypted and resumable, no accounts · Windows, macOS, Linux, Android · Rust, Tauri, iroh" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/UPS-BMC"><img src="./assets/projects/ups-bmc-card.svg" alt="UPS-BMC — outage reports and battery health for USB HID UPS units · Windows · Rust, Slint" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/UPS-BMC"><img src="./assets/projects/ups-bmc-cover.jpg" alt="UPS-BMC cover image" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/Mountly"><img src="./assets/projects/mountly-cover.jpg" alt="Mountly cover image" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/Mountly"><img src="./assets/projects/mountly-card.svg" alt="Mountly — virtual drives for Windows: mount ISO, VHD/VHDX, BIN/CUE, NRG, MDS/MDF and CloneCD images · .NET 10, Avalonia" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer"><img src="./assets/projects/pdf-meta-viewer-card.svg" alt="PDF Meta Viewer — inspect PDF metadata, preview extracted text and export JSON locally · desktop (Windows, macOS, Linux) and Android apps · Java 17+, Swing, Apache Tika" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer"><img src="./assets/projects/pdf-meta-viewer-cover.jpg" alt="PDF Meta Viewer cover image" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/DashCluster"><img src="./assets/projects/dashcluster-cover.jpg" alt="DashCluster cover image" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/DashCluster"><img src="./assets/projects/dashcluster-card.svg" alt="DashCluster — customizable instrument cluster for racing games with live telemetry on any screen and a visual editor · Windows, macOS, Linux, Web · Rust, Slint, WebAssembly" width="100%" /></a></td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/EcuDiagSim"><img src="./assets/projects/ecudiagsim-card.svg" alt="EcuDiagSim — virtual car with networked ECUs on a simulated CAN bus; inject faults and diagnose them with OBD-II and UDS · Windows, macOS, Linux · C++20, Qt 6" width="100%" /></a></td>
+  <td width="50%" align="center" valign="middle"><a href="https://github.com/Alexxfromgit/EcuDiagSim"><img src="./assets/projects/ecudiagsim-cover.jpg" alt="EcuDiagSim cover image" width="100%" /></a></td>
+</tr>
+</table>
+
+<h2 id="test-automation-frameworks">&nbsp;✦&nbsp;&nbsp;Test&nbsp;Automation&nbsp;Frameworks</h2>
+
+<table>
+<tr>
+  <td width="50%" align="center" valign="top">
+    <a href="https://github.com/Alexxfromgit/TAF-Mobile-JAVA"><img src="./assets/projects/TAF-Mobile-JAVA-Social-Preview.jpg" alt="TAF Mobile JAVA — Appium mobile UI test framework" width="100%" /></a>
+    <br><b><a href="https://github.com/Alexxfromgit/TAF-Mobile-JAVA">TAF · Mobile JAVA</a></b>
+    <br><sub>Cross-platform screen objects · smart sessions · network mocking · screen performance timings</sub>
+  </td>
+  <td width="50%" align="center" valign="top">
+    <a href="https://github.com/Alexxfromgit/TAF-Cucumber-JAVA"><img src="./assets/projects/TAF-Cucumber-JAVA-Social-Preview.jpg" alt="TAF Cucumber JAVA — BDD test automation framework" width="100%" /></a>
+    <br><b><a href="https://github.com/Alexxfromgit/TAF-Cucumber-JAVA">TAF · Cucumber JAVA</a></b>
+    <br><sub>BDD with Cucumber · Selenium page objects + REST clients in one suite · quarantine &amp; known issues</sub>
+  </td>
+</tr>
+<tr>
+  <td width="50%" align="center" valign="top">
+    <a href="https://github.com/Alexxfromgit/TAF-Contract-Tests"><img src="./assets/projects/TAF-Contract-Tests-Social-Preview.jpg" alt="TAF Contract Tests — API contract testing framework" width="100%" /></a>
+    <br><b><a href="https://github.com/Alexxfromgit/TAF-Contract-Tests">TAF · Contract Tests</a></b>
+    <br><sub>JSON Schema contracts · OpenAPI validation · drift detection · API coverage · GraphQL</sub>
+  </td>
+  <td width="50%" align="center" valign="top">
+    <a href="https://github.com/Alexxfromgit/TAF-Desktop-DotNet"><img src="./assets/projects/TAF-Desktop-DotNet-Social-Preview.jpg" alt="TAF Desktop .NET — Windows desktop UI test framework" width="100%" /></a>
+    <br><b><a href="https://github.com/Alexxfromgit/TAF-Desktop-DotNet">TAF · Desktop .NET</a></b>
+    <br><sub>Windows desktop UI automation with FlaUI · WPF, WinForms &amp; Win32 · backend mocking · Allure</sub>
+  </td>
+</tr>
+</table>
+
+<details>
+  <summary><b>&nbsp;✦&nbsp;&nbsp;Earlier DevOps work &amp; more…</b></summary>
+  <br>
+  <ul>
+    <li>🜂 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Salt_formula_users"><b>Salt Formula · User Control</b></a> — centralised user management across controlled hosts with SaltStack.</li>
+    <li>🜃 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Bash_Script_For_SysInfo_Collection"><b>SysInfo Collector</b></a> — hardware, OS, and network interface details in one readable report.</li>
+    <li>🜄 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Backup_With_Bash_Script"><b>Bash Backup Utility</b></a> — lightweight, schedulable, dependency-free backups in pure Bash.</li>
+    <li>🜁 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Deploy_an_infrastructure_of_2_VMs"><b>Two-VM Infrastructure</b></a> — automated deployment with <code>libvirt</code>, <code>virt-install</code>, and <code>cloud-init</code>.</li>
+    <li>🜔 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Creating_a_topology_from_2x_VM"><b>VM Topology Builder</b></a> — bootstrapping a two-VM topology from scratch.</li>
+    <li>🜚 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Poor_Configuration_Management"><b>Poor Config Management</b> (Anti-pattern Lab)</a> — a teaching repo showing what <i>not</i> to do.</li>
+    <li>📜 &nbsp;Browse all <a href="https://github.com/Alexxfromgit?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAlexxfromgit&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&color=8b0010&logo=github&logoColor=c8c0b8" alt="repository count" valign="middle" /></a> → <a href="https://github.com/Alexxfromgit?tab=repositories">github.com/Alexxfromgit?tab=repositories</a></li>
+  </ul>
+</details>
+
 <!-- ───────────────  SECTION DIVIDER  ─────────────── -->
 <p align="center"><img src="./assets/blood-divider.svg" alt="" width="100%" /></p>
 
-<h2 id="about-me">&nbsp;✦&nbsp;&nbsp;About&nbsp;Me</h2>
+<h2 id="core-toolkit">&nbsp;✦&nbsp;&nbsp;Core&nbsp;Toolkit</h2>
 
 <table>
-<tr>
-<td valign="top" width="62%">
-
-<table>
-<tr>
-  <td><b><sub>ROLE</sub></b></td>
-  <td><b>Software Engineer in Test</b> · Cross-platform App Developer</td>
-</tr>
 <tr>
   <td><b><sub>TEST AUTOMATION</sub></b></td>
   <td>
@@ -83,27 +144,6 @@
     <img src="https://img.shields.io/badge/Claude-0a0a0f?style=flat-square&logo=claude&logoColor=D97757" alt="Claude" />
     <br><sub>multi-agent pipelines · LLM tool servers over COM automation</sub>
   </td>
-</tr>
-<tr>
-  <td><b><sub>STUDYING</sub></b></td>
-  <td>AI agent architecture · Rust · cross-platform crypto (UniFFI)</td>
-</tr>
-<tr>
-  <td><b><sub>ASK ME ABOUT</sub></b></td>
-  <td>test framework design · .NET desktop automation · shipping one app to iOS &amp; Android</td>
-</tr>
-</table>
-
-</td>
-<td valign="top" width="38%" align="center">
-
-<img src="./assets/status-pulse.svg" alt="system online" width="100%" />
-
-<br><br>
-
-<sub><i>"Good software ships on every platform —<br>and proves it with tests that never flake."</i></sub>
-
-</td>
 </tr>
 </table>
 
@@ -225,111 +265,8 @@
   </a>
 </p>
 
-<!-- ───────────────  SECTION DIVIDER  ─────────────── -->
-<p align="center"><img src="./assets/blood-divider.svg" alt="" width="100%" /></p>
-
-<h2 id="featured-projects">&nbsp;✦&nbsp;&nbsp;Featured&nbsp;Projects</h2>
-
-<h3 id="test-automation-frameworks">&nbsp;✦&nbsp;&nbsp;Test Automation Frameworks</h3>
-
-<table>
-<tr>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/TAF-Appium-JAVA"><img src="./assets/projects/TAF-Appium-JAVA-Social-Preview.jpg" alt="TAF Appium JAVA — mobile test automation framework" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/TAF-Appium-JAVA">TAF · Appium JAVA</a></b>
-    <br><sub>Android &amp; iOS native apps + mobile web · typed W3C capabilities · parallel devices · Allure</sub>
-  </td>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/TAF-Mobile-JAVA"><img src="./assets/projects/TAF-Mobile-JAVA-Social-Preview.jpg" alt="TAF Mobile JAVA — Appium mobile UI test framework" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/TAF-Mobile-JAVA">TAF · Mobile JAVA</a></b>
-    <br><sub>Cross-platform screen objects · smart sessions · network mocking · screen performance timings</sub>
-  </td>
-</tr>
-<tr>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/TAF-Cucumber-JAVA"><img src="./assets/projects/TAF-Cucumber-JAVA-Social-Preview.jpg" alt="TAF Cucumber JAVA — BDD test automation framework" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/TAF-Cucumber-JAVA">TAF · Cucumber JAVA</a></b>
-    <br><sub>BDD with Cucumber · Selenium page objects + REST clients in one suite · quarantine &amp; known issues</sub>
-  </td>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/TAF-Contract-Tests"><img src="./assets/projects/TAF-Contract-Tests-Social-Preview.jpg" alt="TAF Contract Tests — API contract testing framework" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/TAF-Contract-Tests">TAF · Contract Tests</a></b>
-    <br><sub>JSON Schema contracts · OpenAPI validation · drift detection · API coverage · GraphQL</sub>
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/TAF-Desktop-DotNet"><img src="./assets/projects/TAF-Desktop-DotNet-Social-Preview.jpg" alt="TAF Desktop .NET — Windows desktop UI test framework" width="50%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/TAF-Desktop-DotNet">TAF · Desktop .NET</a></b>
-    <br><sub>Windows desktop UI automation with FlaUI · WPF, WinForms &amp; Win32 · backend mocking · Allure</sub>
-  </td>
-</tr>
-</table>
-
-<h3 id="desktop-mobile-tools">&nbsp;✦&nbsp;&nbsp;Desktop & Mobile Tools</h3>
-
-<table>
-<tr>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer"><img src="./assets/projects/PDF-Meta-Viewer-Social-Preview.jpg" alt="PDF Meta Viewer — desktop PDF metadata viewer" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer">PDF Meta Viewer</a></b>
-    <br><sub>Swing desktop app that extracts PDF metadata with Apache Tika · JSON export</sub>
-  </td>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer-Android"><img src="./assets/projects/PDF-Meta-Viewer-Android-Social-Preview.jpg" alt="PDF Meta Viewer Android — Android PDF metadata viewer" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/PDF-Meta-Viewer-Android">PDF Meta Viewer · Android</a></b>
-    <br><sub>Android app that extracts and exports PDF metadata using Apache Tika</sub>
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/photo-rename-exif"><img src="./assets/projects/Photo-Rename-Exif-Social-Preview.jpg" alt="Photo Rename EXIF — PowerShell photo renaming script" width="50%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/photo-rename-exif">Photo Rename · EXIF</a></b>
-    <br><sub>PowerShell script that renames photos by EXIF DateTimeOriginal, falling back to file creation date</sub>
-  </td>
-</tr>
-</table>
-
-<h3 id="libraries-cryptography">&nbsp;✦&nbsp;&nbsp;Libraries & Cryptography</h3>
-
-<table>
-<tr>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/com-iterop-vba-library"><img src="./assets/projects/com-iterop-vba-library-Social-Preview.jpg" alt="COM Interop VBA Library — .NET COM library for Excel/VBA" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/com-iterop-vba-library">COM Interop · VBA Library</a></b>
-    <br><sub>.NET Framework 3.5 COM server exposing calculation functions to VBA / Excel macros</sub>
-  </td>
-  <td width="50%" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/com-visible-expose-library"><img src="./assets/projects/com-visible-expose-library-Social-Preview.jpg" alt="COM Visible Expose Library — .NET COM library for Excel/VBA" width="100%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/com-visible-expose-library">COM Visible · Expose Library</a></b>
-    <br><sub>.NET Framework 4.5 · 64-bit COM interop for VBA / Excel · early &amp; late binding</sub>
-  </td>
-</tr>
-<tr>
-  <td colspan="2" align="center" valign="top">
-    <a href="https://github.com/Alexxfromgit/Epistola-Crypto"><img src="./assets/projects/Epistola-Crypto-Social-Preview-2.jpg" alt="Epistola Crypto — Olm core for Epistola secret chats" width="50%" /></a>
-    <br><b><a href="https://github.com/Alexxfromgit/Epistola-Crypto">Epistola Crypto</a></b>
-    <br><sub>Olm core for Epistola secret chats · Rust + vodozemac behind UniFFI, shared by Android &amp; iOS</sub>
-  </td>
-</tr>
-</table>
-
-<details>
-  <summary><b>&nbsp;✦&nbsp;&nbsp;Earlier DevOps work &amp; more…</b></summary>
-  <br>
-  <ul>
-    <li>🜂 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Salt_formula_users"><b>Salt Formula · User Control</b></a> — centralised user management across controlled hosts with SaltStack.</li>
-    <li>🜃 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Bash_Script_For_SysInfo_Collection"><b>SysInfo Collector</b></a> — hardware, OS, and network interface details in one readable report.</li>
-    <li>🜄 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Backup_With_Bash_Script"><b>Bash Backup Utility</b></a> — lightweight, schedulable, dependency-free backups in pure Bash.</li>
-    <li>🜁 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Deploy_an_infrastructure_of_2_VMs"><b>Two-VM Infrastructure</b></a> — automated deployment with <code>libvirt</code>, <code>virt-install</code>, and <code>cloud-init</code>.</li>
-    <li>🜔 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Creating_a_topology_from_2x_VM"><b>VM Topology Builder</b></a> — bootstrapping a two-VM topology from scratch.</li>
-    <li>🜚 &nbsp;<a href="https://github.com/Alexxfromgit/DevOps_Poor_Configuration_Management"><b>Poor Config Management</b> (Anti-pattern Lab)</a> — a teaching repo showing what <i>not</i> to do.</li>
-    <li>📜 &nbsp;Browse all <a href="https://github.com/Alexxfromgit?tab=repositories"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FAlexxfromgit&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&color=8b0010&logo=github&logoColor=c8c0b8" alt="repository count" valign="middle" /></a> → <a href="https://github.com/Alexxfromgit?tab=repositories">github.com/Alexxfromgit?tab=repositories</a></li>
-  </ul>
-</details>
-
-<!-- ───────────────  SECTION DIVIDER  ─────────────── -->
-<p align="center"><img src="./assets/blood-divider.svg" alt="" width="100%" /></p>
+<!-- ───────────────  HEARTBEAT  ─────────────── -->
+<p align="center"><img src="./assets/status-pulse.svg" alt="system online" width="420" /></p>
 
 <h2 id="thought-of-the-day">&nbsp;✦&nbsp;&nbsp;Thought&nbsp;of&nbsp;the&nbsp;Day</h2>
 

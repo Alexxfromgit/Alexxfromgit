@@ -1,355 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" preserveAspectRatio="xMidYMid slice" role="img" aria-label="亚历山大大帝 - Software Engineer In Test banner">
-  <defs>
-    <!-- ATMOSPHERIC CLOUD PATCHES — soft cool-grey blobs, very subtle -->
-    <radialGradient id="cloud1" cx="22%" cy="48%" r="32%">
-      <stop offset="0%"   stop-color="#3a3742" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cloud2" cx="78%" cy="42%" r="32%">
-      <stop offset="0%"   stop-color="#322f3a" stop-opacity="0.3"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cloud3" cx="15%" cy="80%" r="22%">
-      <stop offset="0%"   stop-color="#2c2935" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cloud4" cx="85%" cy="78%" r="22%">
-      <stop offset="0%"   stop-color="#2e2b38" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cloud5" cx="50%" cy="15%" r="20%">
-      <stop offset="0%"   stop-color="#28262e" stop-opacity="0.2"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cloud6" cx="50%" cy="92%" r="22%">
-      <stop offset="0%"   stop-color="#2a2832" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
-    </radialGradient>
-
-    <!-- VIGNETTE — strong corner darkening -->
-    <radialGradient id="vignette" cx="50%" cy="50%" r="75%">
-      <stop offset="40%"  stop-color="#000000" stop-opacity="0"/>
-      <stop offset="100%" stop-color="#000000" stop-opacity="0.95"/>
-    </radialGradient>
-
-    <!-- BLOOD GRADIENT for the (now subtle) strip -->
-    <linearGradient id="bloodGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%"   stop-color="#3a0006" stop-opacity="0.6"/>
-      <stop offset="20%"  stop-color="#7a000d"/>
-      <stop offset="50%"  stop-color="#c41e3a"/>
-      <stop offset="80%"  stop-color="#7a000d"/>
-      <stop offset="100%" stop-color="#3a0006" stop-opacity="0.6"/>
-    </linearGradient>
-
-    <!-- GRAIN TEXTURE — fine noise (renders only in real browsers, bonus texture) -->
-    <filter id="grain" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="11" stitchTiles="stitch"/>
-      <feColorMatrix values="0 0 0 0 0.55   0 0 0 0 0.55   0 0 0 0 0.6   0 0 0 0.4 0"/>
-    </filter>
-
-    <!-- PROCEDURAL DENSE STARFIELD — bonus in browsers, won't show in cairosvg preview -->
-    <filter id="starfield" x="0%" y="0%" width="100%" height="100%">
-      <feTurbulence type="fractalNoise" baseFrequency="2.4" numOctaves="1" seed="9" stitchTiles="stitch"/>
-      <feColorMatrix values="0 0 0 0 1   0 0 0 0 1   0 0 0 0 1   0 0 0 28 -27"/>
-    </filter>
-
-    <!-- TURBULENT BLINDFOLD edge filter -->
-    <filter id="rough" x="-10%" y="-50%" width="120%" height="200%">
-      <feTurbulence type="fractalNoise" baseFrequency="0.025 0.06" numOctaves="3" seed="7"/>
-      <feDisplacementMap in="SourceGraphic" scale="14"/>
-    </filter>
-
-    <!-- SOFT RED GLOW -->
-    <filter id="redGlow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="2.5" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
-    </filter>
-  </defs>
-
-  <!-- BASE: pure black -->
-  <rect width="1200" height="360" fill="#000000"/>
-
-  <!-- CLOUD PATCHES: soft organic blobs simulating atmospheric fog -->
-  <rect width="1200" height="360" fill="url(#cloud1)"/>
-  <rect width="1200" height="360" fill="url(#cloud2)"/>
-  <rect width="1200" height="360" fill="url(#cloud3)"/>
-  <rect width="1200" height="360" fill="url(#cloud4)"/>
-  <rect width="1200" height="360" fill="url(#cloud5)"/>
-  <rect width="1200" height="360" fill="url(#cloud6)"/>
-
-  <!-- HAND-PLACED STARS (140 of them) -->
-  <!-- STATIC SCATTERED STARS -->
-  <g fill="#ffffff">
-    <circle cx="243" cy="27" r="0.5" opacity="0.3"/>
-    <circle cx="300" cy="67" r="0.4" opacity="0.7"/>
-    <circle cx="193" cy="317" r="0.4" opacity="0.3"/>
-    <circle cx="462" cy="134" r="0.4" opacity="0.3"/>
-    <circle cx="422" cy="294" r="0.4" opacity="0.5"/>
-    <circle cx="584" cy="18" r="0.5" opacity="0.3"/>
-    <circle cx="880" cy="189" r="0.3" opacity="0.3"/>
-    <circle cx="704" cy="67" r="0.3" opacity="0.3"/>
-    <circle cx="719" cy="324" r="0.3" opacity="0.3"/>
-    <circle cx="955" cy="289" r="0.3" opacity="0.9"/>
-    <circle cx="176" cy="297" r="0.3" opacity="0.5"/>
-    <circle cx="755" cy="310" r="0.3" opacity="0.3"/>
-    <circle cx="481" cy="163" r="1.2" opacity="0.7"/>
-    <circle cx="221" cy="209" r="0.3" opacity="0.5"/>
-    <circle cx="762" cy="98" r="0.3" opacity="0.3"/>
-    <circle cx="561" cy="51" r="0.4" opacity="0.3"/>
-    <circle cx="516" cy="98" r="0.4" opacity="0.3"/>
-    <circle cx="1155" cy="127" r="0.4" opacity="0.7"/>
-    <circle cx="129" cy="132" r="0.5" opacity="0.7"/>
-    <circle cx="836" cy="152" r="0.3" opacity="0.9"/>
-    <circle cx="1176" cy="176" r="0.3" opacity="0.5"/>
-    <circle cx="954" cy="88" r="0.3" opacity="0.3"/>
-    <circle cx="1164" cy="290" r="0.3" opacity="0.5"/>
-    <circle cx="832" cy="200" r="0.3" opacity="0.9"/>
-    <circle cx="1058" cy="267" r="0.3" opacity="0.3"/>
-    <circle cx="239" cy="93" r="0.4" opacity="0.7"/>
-    <circle cx="879" cy="320" r="0.3" opacity="0.5"/>
-    <circle cx="973" cy="285" r="0.3" opacity="0.5"/>
-    <circle cx="38" cy="73" r="0.4" opacity="0.5"/>
-    <circle cx="561" cy="343" r="0.3" opacity="0.3"/>
-    <circle cx="338" cy="247" r="0.3" opacity="0.7"/>
-    <circle cx="554" cy="271" r="0.5" opacity="0.5"/>
-    <circle cx="232" cy="335" r="0.3" opacity="0.5"/>
-    <circle cx="422" cy="93" r="0.3" opacity="0.3"/>
-    <circle cx="1101" cy="15" r="0.4" opacity="0.5"/>
-    <circle cx="244" cy="200" r="0.7" opacity="0.7"/>
-    <circle cx="644" cy="137" r="0.3" opacity="0.7"/>
-    <circle cx="176" cy="58" r="0.5" opacity="0.7"/>
-    <circle cx="1105" cy="79" r="0.3" opacity="0.5"/>
-    <circle cx="1140" cy="99" r="0.3" opacity="0.7"/>
-    <circle cx="881" cy="123" r="0.7" opacity="0.7"/>
-    <circle cx="426" cy="174" r="0.3" opacity="0.7"/>
-    <circle cx="779" cy="239" r="0.7" opacity="0.5"/>
-    <circle cx="522" cy="130" r="0.3" opacity="0.3"/>
-    <circle cx="1149" cy="132" r="0.4" opacity="0.3"/>
-    <circle cx="135" cy="132" r="0.3" opacity="0.3"/>
-    <circle cx="691" cy="51" r="0.4" opacity="0.3"/>
-    <circle cx="1009" cy="124" r="0.4" opacity="0.7"/>
-    <circle cx="1184" cy="310" r="0.4" opacity="0.7"/>
-    <circle cx="848" cy="112" r="0.3" opacity="0.7"/>
-    <circle cx="740" cy="231" r="0.4" opacity="0.7"/>
-    <circle cx="125" cy="345" r="0.3" opacity="0.5"/>
-    <circle cx="709" cy="70" r="0.3" opacity="0.3"/>
-    <circle cx="933" cy="86" r="0.4" opacity="0.3"/>
-    <circle cx="526" cy="53" r="0.4" opacity="0.7"/>
-    <circle cx="1142" cy="65" r="0.3" opacity="0.9"/>
-    <circle cx="45" cy="62" r="0.7" opacity="0.7"/>
-    <circle cx="355" cy="223" r="0.4" opacity="0.3"/>
-    <circle cx="836" cy="45" r="0.3" opacity="0.3"/>
-    <circle cx="814" cy="150" r="0.7" opacity="0.7"/>
-    <circle cx="599" cy="231" r="0.4" opacity="0.7"/>
-    <circle cx="1153" cy="264" r="0.3" opacity="0.3"/>
-    <circle cx="134" cy="311" r="0.5" opacity="0.3"/>
-    <circle cx="657" cy="44" r="0.3" opacity="0.5"/>
-    <circle cx="1102" cy="95" r="0.3" opacity="0.5"/>
-    <circle cx="395" cy="50" r="0.4" opacity="0.7"/>
-    <circle cx="496" cy="221" r="0.3" opacity="0.7"/>
-    <circle cx="519" cy="311" r="0.4" opacity="0.5"/>
-    <circle cx="873" cy="313" r="0.4" opacity="0.3"/>
-    <circle cx="549" cy="119" r="0.4" opacity="0.3"/>
-    <circle cx="558" cy="217" r="0.3" opacity="0.5"/>
-    <circle cx="951" cy="176" r="0.7" opacity="0.9"/>
-    <circle cx="34" cy="249" r="0.4" opacity="0.5"/>
-    <circle cx="219" cy="52" r="0.4" opacity="0.5"/>
-    <circle cx="286" cy="193" r="0.7" opacity="0.7"/>
-    <circle cx="771" cy="160" r="0.3" opacity="0.7"/>
-    <circle cx="634" cy="328" r="1.2" opacity="0.7"/>
-    <circle cx="1098" cy="19" r="0.4" opacity="0.5"/>
-    <circle cx="227" cy="83" r="0.3" opacity="0.7"/>
-    <circle cx="1148" cy="94" r="0.3" opacity="0.5"/>
-    <circle cx="717" cy="119" r="0.4" opacity="0.7"/>
-    <circle cx="1050" cy="265" r="0.3" opacity="0.9"/>
-    <circle cx="119" cy="62" r="0.4" opacity="0.7"/>
-    <circle cx="105" cy="16" r="0.3" opacity="0.3"/>
-    <circle cx="551" cy="97" r="0.5" opacity="0.5"/>
-    <circle cx="890" cy="302" r="0.3" opacity="0.3"/>
-    <circle cx="320" cy="294" r="0.3" opacity="0.5"/>
-    <circle cx="1146" cy="90" r="0.4" opacity="0.3"/>
-    <circle cx="761" cy="35" r="0.7" opacity="0.3"/>
-    <circle cx="526" cy="67" r="0.3" opacity="0.5"/>
-    <circle cx="847" cy="332" r="0.5" opacity="0.9"/>
-    <circle cx="499" cy="98" r="0.9" opacity="0.7"/>
-    <circle cx="859" cy="27" r="0.3" opacity="0.9"/>
-    <circle cx="858" cy="142" r="0.3" opacity="0.7"/>
-    <circle cx="236" cy="210" r="0.7" opacity="0.7"/>
-    <circle cx="470" cy="117" r="0.5" opacity="0.5"/>
-    <circle cx="640" cy="131" r="0.3" opacity="0.7"/>
-    <circle cx="831" cy="183" r="0.3" opacity="0.3"/>
-    <circle cx="586" cy="194" r="0.4" opacity="0.5"/>
-    <circle cx="1113" cy="184" r="0.9" opacity="0.3"/>
-    <circle cx="549" cy="106" r="0.4" opacity="0.9"/>
-    <circle cx="93" cy="70" r="0.4" opacity="0.3"/>
-    <circle cx="657" cy="238" r="0.4" opacity="0.5"/>
-    <circle cx="803" cy="310" r="0.3" opacity="0.3"/>
-    <circle cx="908" cy="15" r="0.4" opacity="0.7"/>
-    <circle cx="418" cy="201" r="0.4" opacity="0.9"/>
-    <circle cx="691" cy="334" r="0.3" opacity="0.7"/>
-    <circle cx="630" cy="274" r="0.3" opacity="0.5"/>
-    <circle cx="839" cy="166" r="0.4" opacity="0.3"/>
-    <circle cx="791" cy="104" r="0.4" opacity="0.3"/>
-    <circle cx="1137" cy="15" r="0.3" opacity="0.3"/>
-    <circle cx="674" cy="253" r="0.4" opacity="0.7"/>
-    <circle cx="1061" cy="257" r="0.5" opacity="0.9"/>
-    <circle cx="362" cy="58" r="0.3" opacity="0.7"/>
-    <circle cx="701" cy="62" r="0.5" opacity="0.7"/>
-    <circle cx="650" cy="130" r="0.5" opacity="0.3"/>
-    <circle cx="109" cy="140" r="1.2" opacity="0.5"/>
-    <circle cx="164" cy="248" r="0.4" opacity="0.5"/>
-    <circle cx="413" cy="211" r="0.4" opacity="0.3"/>
-    <circle cx="26" cy="69" r="0.5" opacity="0.3"/>
-    <circle cx="1075" cy="252" r="0.3" opacity="0.3"/>
-    <circle cx="263" cy="248" r="0.3" opacity="0.5"/>
-    <circle cx="1102" cy="301" r="0.4" opacity="0.9"/>
-    <circle cx="921" cy="328" r="0.5" opacity="0.7"/>
-    <circle cx="888" cy="295" r="0.4" opacity="0.3"/>
-    <circle cx="987" cy="245" r="0.3" opacity="0.3"/>
-    <circle cx="582" cy="281" r="0.4" opacity="0.3"/>
-    <circle cx="915" cy="54" r="0.5" opacity="0.3"/>
-    <circle cx="702" cy="178" r="0.7" opacity="0.3"/>
-    <circle cx="323" cy="133" r="0.3" opacity="0.3"/>
-    <circle cx="453" cy="47" r="0.4" opacity="0.3"/>
-    <circle cx="969" cy="227" r="0.3" opacity="0.7"/>
-    <circle cx="812" cy="314" r="0.9" opacity="0.3"/>
-    <circle cx="794" cy="259" r="0.3" opacity="0.5"/>
-    <circle cx="813" cy="229" r="0.4" opacity="0.7"/>
-    <circle cx="466" cy="264" r="0.3" opacity="0.5"/>
-    <circle cx="74" cy="214" r="0.3" opacity="0.7"/>
-    <circle cx="843" cy="99" r="0.5" opacity="0.9"/>
-    <circle cx="1108" cy="28" r="0.7" opacity="0.5"/>
-    <circle cx="70" cy="57" r="0.4" opacity="0.3"/>
-  </g>
-
-  <!-- ANIMATED TWINKLING ACCENT STARS -->
-  <g fill="#ffffff">
-    <circle cx="995" cy="123" r="0.8">
-      <animate attributeName="opacity" values="0.15;0.96;0.15" dur="3.8s" begin="0.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="826" cy="172" r="1.4">
-      <animate attributeName="opacity" values="0.11;0.85;0.11" dur="5.0s" begin="0.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="156" cy="209" r="1.0">
-      <animate attributeName="opacity" values="0.11;0.85;0.11" dur="3.0s" begin="2.9s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="556" cy="132" r="1.5">
-      <animate attributeName="opacity" values="0.17;0.87;0.17" dur="4.5s" begin="0.7s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="496" cy="268" r="1.4">
-      <animate attributeName="opacity" values="0.19;0.96;0.19" dur="4.9s" begin="0.5s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="284" cy="113" r="1.6">
-      <animate attributeName="opacity" values="0.15;0.95;0.15" dur="3.1s" begin="0.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="818" cy="233" r="1.6">
-      <animate attributeName="opacity" values="0.22;0.89;0.22" dur="3.3s" begin="1.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="667" cy="91" r="1.4">
-      <animate attributeName="opacity" values="0.18;0.95;0.18" dur="4.3s" begin="0.1s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="191" cy="289" r="1.3">
-      <animate attributeName="opacity" values="0.17;0.92;0.17" dur="2.8s" begin="1.3s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="791" cy="265" r="1.4">
-      <animate attributeName="opacity" values="0.24;0.89;0.24" dur="4.0s" begin="2.2s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="1040" cy="268" r="1.1">
-      <animate attributeName="opacity" values="0.23;0.97;0.23" dur="4.8s" begin="0.8s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="227" cy="172" r="1.5">
-      <animate attributeName="opacity" values="0.19;0.91;0.19" dur="3.5s" begin="1.4s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="108" cy="283" r="1.5">
-      <animate attributeName="opacity" values="0.22;0.9;0.22" dur="3.3s" begin="0.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="615" cy="314" r="0.8">
-      <animate attributeName="opacity" values="0.21;0.92;0.21" dur="5.4s" begin="0.3s" repeatCount="indefinite"/>
-    </circle>
-  </g>
-
-
-  <!-- GRAIN OVERLAY: very subtle gritty noise (browsers only render this — won't show in cairosvg preview) -->
-  <rect width="1200" height="360" fill="white" filter="url(#grain)" opacity="0.04"/>
-
-  <!-- VIGNETTE: darken edges (always renders) -->
-  <rect width="1200" height="360" fill="url(#vignette)"/>
-
-  <!-- CORNER BRACKETS: faint gothic frame hint -->
-  <g stroke="#3a0006" stroke-width="1" fill="none" opacity="0.55">
-    <path d="M 20 20 L 20 60 M 20 20 L 60 20"/>
-    <path d="M 1180 20 L 1180 60 M 1180 20 L 1140 20"/>
-    <path d="M 20 340 L 20 300 M 20 340 L 60 340"/>
-    <path d="M 1180 340 L 1180 300 M 1180 340 L 1140 340"/>
-  </g>
-
-  <!-- MAIN TITLE: 亚历山大大帝 (Alexander the Great) -->
-  <text x="600" y="208" font-family="'Noto Serif CJK SC', 'Source Han Serif SC', STSong, 'Songti SC', SimSun, 'Microsoft YaHei', serif" font-size="72" font-weight="700"
-        fill="#d4ccc0" text-anchor="middle" letter-spacing="8">
-    亚历山大大帝
-    <animate attributeName="opacity" values="0.88;1;0.88" dur="6s" repeatCount="indefinite"/>
-  </text>
-
-  <!-- SUBTLE RED STAIN STRIP across eye-line — low opacity so title reads clearly -->
-  <g filter="url(#rough)">
-    <rect x="280" y="148" width="640" height="42" fill="url(#bloodGrad)" opacity="0.4">
-      <animate attributeName="opacity" values="0.32;0.5;0.32" dur="4.5s" repeatCount="indefinite"/>
-    </rect>
-  </g>
-
-  <!-- TANGLED RED THREADS -->
-  <g stroke="#d62246" stroke-width="1.1" fill="none" opacity="0.7" stroke-linecap="round" filter="url(#redGlow)">
-    <path d="M 290 158 Q 360 145, 420 162 T 540 152 T 660 168 T 780 154 T 905 162"/>
-    <path d="M 295 172 Q 380 185, 450 168 T 570 182 T 690 165 T 810 178 T 905 172" opacity="0.6"/>
-    <path d="M 300 180 Q 400 162, 470 184 T 590 168 T 710 186 T 825 170 T 905 184" opacity="0.55"/>
-    <path d="M 290 186 Q 370 170, 440 188 T 560 174 T 680 190 T 800 175 T 905 188" opacity="0.45"/>
-    <path d="M 305 152 Q 420 178, 490 154 T 610 180 T 730 156 T 850 180 T 900 154" opacity="0.4"/>
-  </g>
-
-  <!-- SPLATTER DROPLETS at strip ends -->
-  <g fill="#a30015">
-    <circle cx="265" cy="165" r="1.5" opacity="0.7"/>
-    <circle cx="260" cy="178" r="1" opacity="0.55"/>
-    <circle cx="935" cy="170" r="1.8" opacity="0.7"/>
-    <circle cx="942" cy="162" r="1" opacity="0.55"/>
-    <circle cx="950" cy="180" r="1.3" opacity="0.6"/>
-  </g>
-
-  <!-- SUBTITLE -->
-  <text x="600" y="252" font-family="'Courier New', 'Consolas', monospace" font-size="13" font-weight="600"
-        fill="#8b0010" text-anchor="middle" letter-spacing="4">
-    SOFTWARE  ENGINEER  IN  TEST  ◆  DEVOPS  ◆  INFRASTRUCTURE
-  </text>
-
-  <!-- ANIMATED BLOOD DRIPS -->
-  <g fill="#a30015">
-    <ellipse cx="380" cy="290" rx="1.8" ry="6" opacity="0.5">
-      <animate attributeName="ry" values="4;12;4" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.75;0.3" dur="6s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="283;297;283" dur="6s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="600" cy="290" rx="2" ry="8" opacity="0.6">
-      <animate attributeName="ry" values="6;16;6" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.35;0.85;0.35" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="283;299;283" dur="7.5s" begin="1.4s" repeatCount="indefinite"/>
-    </ellipse>
-    <ellipse cx="820" cy="290" rx="1.8" ry="7" opacity="0.5">
-      <animate attributeName="ry" values="5;13;5" dur="8s" begin="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.3;0.75;0.3" dur="8s" begin="2.8s" repeatCount="indefinite"/>
-      <animate attributeName="cy" values="283;297;283" dur="8s" begin="2.8s" repeatCount="indefinite"/>
-    </ellipse>
-  </g>
-
-  <!-- USERNAME TAG -->
-  <g>
-    <line x1="450" y1="333" x2="540" y2="333" stroke="#3a0006" stroke-width="0.6"/>
-    <text x="600" y="337" font-family="'Courier New', 'Consolas', monospace" font-size="11" font-weight="500"
-          fill="#5a4a52" text-anchor="middle" letter-spacing="4">
-      @ A L E X X F R O M G I T
-    </text>
-    <line x1="660" y1="333" x2="750" y2="333" stroke="#3a0006" stroke-width="0.6"/>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="亚历山大大帝 — Alexxfromgit">
+<defs><style>@font-face{font-family:'hero-title';src:url(data:font/woff2;base64,d09GMgABAAAAAAWEABIAAAAACTwAAAUlAAIAxQAAAAAAAAAAAAAAAAAAAAAAAAAAGYFSGyAcQgZgP1NUQVQqAFQRCAqJLIc6ATYCJAMOCw4ABCAFTAcgDAcXJBgOGwAHII7CtrUzZcKRfGkeRDz8/xrrvvmDmGYN2Tw0lWiRyqEl0ZbxZrsRuaJN9/iH0H88hsd0GkLMSKoaN6upQk10/i+ntwaNhYdXGzjSRPayfyCFF/U+RvcOLKBegpeOMQTDBCPV7DRFJtLfZSgte/z2UQIoFiEEjjY6dfZiMF7Lz0gCx62M6ERw3A5PiQfjvfCUcDDeD89KAUc0gAxOSp+xDqABJDgGDg1lgP5WQGkhoL86OC34TmRMBDmzfjFhFBmpySnXxTZH+Cxp8YyJAC8PlBJvpK+ZR4cD/v4DSBl2p2gDl+EyXIbL3GQHoGbn6T5lH1BBdkbxAzBj9sciyMMWIAMNmmLXmFiYNw0U8wMhEiztfx3IT5AUQIBC9Ka9Gw2CBEXlegNqRzmOjctCbjtTMCXqKfsAkAEp2cIg8xc4BVCOjgKfH1hU428SlB4i+f8HAt9t3lpXtOLO0s7xF4CgEJJMh6qAQMMzyoFeEAcA8Q4k5MC7AA0VhorIMVqNZOM4k1SX4hySwWOTdFINJzmx5M5LRCTTW41LS4hlRUer5bFjYmixheWrd+836iI4QrZ31zLjVUrWXbU2Xrfp+OAElViNxSqYlOu2mY9ca0jTK8j9Rm5XlyEkIS7Wuh6NUPgi765lhspHTVcpifIRrZ49xmj58e1ko3bv9eu+JLBaA5A3QSkrAwhL7QDRtFiI3UzbrEvGA7q6DJXHN/1V8PHW2HZJ95q3T6gZTip8evdqW1J907tABMo3Ibxs1TaCoPqsiYRaPrCi8Lpq/dCqAU4x99usUpp2bdsjHNho0rtxqzC1axmx6tIlU2KQIFGYSrV5aNeOVGfqV0nNNE1j2blzhlqDS5eKSGBFcnQzKNt0bvLAiFbPGmNUvnz7crKxF6GbAaVsWRNlv15WwRDyZgJjLfeF7otWsVtfUfDhd0dudjSwSBNeQc5vBOt/s6GiZImOh8C2qOfYS2MXxLJZqAic6julap5ZmnGGblRF6ui3vG8hz9+WYzsm289L0Y2kzHnzcQ/JCuIHif1eXD4B3RHb2R6CysLHUD8uuKsfBlOquia2BlT0JaYbFnhbpWV6lklr6HWedeKzd+MDfEwR3sbbr5e0slqhYSmKW3fu8zOmjLKF1F7zVyOGtRkrshVLGjs1ZfVOPMoUst9sILBlnlOv3SLZQcaJUOzMQsjoS/vnof1MMhdsh0thSauSo/WcKE1UbhEI/3FRIG2jcJlrb3LdhpxS65a86d3j8zZKD+IXUoqtiOlOzdGVA2lJFqKTuZlBjoU9s9YYraXPgV1zHtrRYkoVA0LlZIcxQvhWrlvkwrUDdsk7r0zq5bd87aM7TxD/5L9LTASdYvFOMfCvvBXYLP4Pp3vPxhTmnpnvtQZpEfxJ4a8zrdMHG5N/vTKxrPc2E3JtKx4+Ya7TnM6dHhyFK5hTrapGLD5UEVI/d4c8SJ8vY3nwpxRukt++mxA7GfvIbOAGV09a3s2TSZQSve3Omd5TnD/1m2hvfiqOb2r6pGJBes0lNTJuwp7YHPod3nXqvX3amrrt66iXzvO5s6yhYGiP+DAAviEgc9xLIPwZynb9Sk/YCwAeTo7tA+DVBb0G/t9puoylAShEAQiQn/x7BJDegE87XQYExdg8LIohPgkHfAgoVAXEEYN5VmIOg/IJQMECbghCwMBaTwPohBaKFitbknAZfLUYr1PiZPGSKkkUDOL9bSc3+x79rz7HmwFVA/r/jwGmThvuMQcKvZYMWNMGAAA=) format('woff2');}@font-face{font-family:'hero-tag';src:url(data:font/woff2;base64,d09GMgABAAAAABBkABEAAAAAIWgAABAJAAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhYbIBwqBmAAeghKCZwVEQgKnVCZcwE2AiQDOgs6AAQgBQYHIAyBMhsfHhNuDL3HgVLobgD/hwMtDuu5YjaDSBShQCyKSlULi4ninDv009eoYsCo4Tio96Bj179Y5lO/1ue/o257jODPki3PIFl8bIpYHyHJLPz32Hy982ZmRf/reNckIyoMigNogg3JiFWA5CDUaRrEKsddypTARQMs6PtdTbCD+6LUvlIQHmjOt6jLJFshcOgAc0kB2A9YAJx/+mXiaS3wVHj+tX3zogIP8sKj2iWD2Mpg+Qa+Th6a8Ict6i1KznTVzeD5H144PJ72zeZkOml+EzO4YbEMAtOD1H4YfuXP7SZBxG9m2Y/cKyrEHmJyPyHTQ1PSVaJFR1uSREVIzdPj88P/f51Z++6XAkzdFGWA2hRdSqxS/XmyPPpfGpAcU8CJPAHPsBRyJgC4hBURVc6WQO3u6bkttui2rUG3IfrKVwdK54SbjWZDe9TeOGEThxebBQMmwCBharpxzye1mct87IablragSfyXQC5pwExZzkr0xLpHd/38AT0k+OjQH3wk6HntAG7fjtm9XGCvZLOFv9RpvvCGTUuL8AULF0b8jMchRnwDWBmlD/TBoIU4ydqeMg3HhgT781Pw+MMXspxzOMAhTnIf7/sVmt06cs+gG1KGpi3kfjH7E/6faVMmxXxSqDRLtsvCKuyTC3JWPK+Zwq+2vO2Pf42dP0/qGnptWPi1Y5u4CyD8h56liYm8+getR69QTz4kRofovMrH0m9fwrz816VeKnP95rwHrgDqeAAV5hhA0EzHAQb16gMc0v3k3WcW4oiQknOsrHsUa1uRMB6cCLbBOCoddHgysEKBOZJWL3kYR4Pbs7hySWDUOITaNcpRgcP03YZEC0KJIjwSMzVZR4kNqtRJJ7wdQtmHoVNbOJlPUNeSh7vtfUwFUdfvBdYOYSV3wORe6+SVSS1h6eh87COSIwb1IJreOsmx9L/ykEyVUd3s1+aeGKfxXDajfwDMsTkHjhOwc1Uec9wj6vH6Tvnnyxz1Mf8UKZt1xcBoZgXZ10hCjRZQIBOBvHSCxp2EZhHdovPewBRQXS4bxeaqlaMA2GTPmcBbOViaIcq0J1RO6Zsv1xrrYI1D2W7KO67sWVLzJsiT1LTzja3OWwU0YHB9gEKoSb8uw6IKYCsFVj4GK2BCmw4YEI27uJz/IykLlyIyGSyVx6d3MzEYrcJJXPPJQ9bhyeTZnD4eowKEPMukz3LpHB7AUFA6aA4hnZaDO8sbizkXh4VPXgk46kIuG/WT/HSapbi2k7xTb2s+4KGywhpX+TjgA0wieHwJHCbBs2j4R3AMPwwIRJZjvnH5R1LpsxzBLP1ZQFjUQIBXB6nS49iu41T1JBDi1W56td/hOz+NcOYIFTp56AReFzCPiGhmNTOP1XvALwN7VeD+6erCOOSx/xVEh/6019LkvucwxKpv67mz4XGGL9WZIwTsWML4oRWky8YggYV3VH2qLMZChcLaQSKwKBNcizgGS1GI0A/MYP632L8oHXJKYozeWBsx93+GGtVHfsehaxZIUKEn+lQQSEXBqCQ4lQVRRShUFSrVhEZ1oVNDGIUeaDDeEDW9OkgqDXg3dG4e6AX0SMyn2ft6tJvPT1ETC3jRaLbX/M23w2xEioAWAjIE5AhoQ0A7AjoQ0ImALgR0IzT2Q9rspYFopphkpBAniCp+QH8CNwyC4cT50kwHhiAyk9AWtWzoLH/sKO08QMOJW7G6tWvp92YMTVdFeybpllnqjbjo2HGNo5D72m8Yw0I5y5rc2wajPtxXhN5PaLqsPtaNOqo99j4l45BWZjbkANpfKDCB5lwbmISHIOcl5VOoTHpdmvH1A7YC8xf9rw2baZH0zXkDLQ6Tqj2n1wLTAHpfCxYhhxz63tWWFSyuf+/7TaTtJ6lzmUlJc20XVIsUX1k4O0yCPEo/KawG95Oy1UGLUQWT0mdUOZ1muzXCLOCpL/Eu6nWIuVMUlm6FxOJinV+PSJcvKhUfnum0bDjF5BTmmJR01SyL1qI0q7L/hFG8oHDOQ9mP9CZX3LOn1UPkbbXArD+UZNJKVnLabqR7zKUwMc5UWDBHsm6+3zIo4W2JVjlNjbTqXc19o6CEI4/qyGkvPpBJBPKoGW9HTFvan7qgTR1DpvNHO0c0OxnmZgmVxpPyfu8C047bsyStNXVQu9cZc75bcs/tnP09/TFTPeQPYDoK7fwRzMS+uTnPrrGfhEdQ2TBYRZ9S0JujXub91oJt0XxO0p1VWml0Q0b0M6pZ8lh2wtP6HzHLZLaL57L7trrhfM6kvelKXwowEz2jviJyp73WK+iGG/DN6xn6wQCj3DmV6zk+PT/fS4uooIDPRAuXwJRLy+8EvWsqjUz7LPdYsIKk9lkOI6sYQNYH1oTSem8UbAjVmzhsiC0utN0bBTtCo7v4CSLs2DOU9vug4MBQfYgVKo6EimOh4kSoPpULpYloJGKQiEU6DodFPBYJWCRiN0k3MJLBSAEjFYw0MNLByAAjEzqyTHY4BNHNPuJvc18zB5jOdbx1Ar4lz2QHwlF+N8go6AZRYZYjZxSZotjUK9kFTqWAwDXLgJnlwKkiy4knKs1QZYZqM9TYIKrtBlFdN0jVS4/RYI5GczSZo9ku1NINGOlXN2z8jXfrw9xOqEMDFaJPTuqdN4vr6FX4+M7JO+w3CHEYNkbT9J5Lz8t4i2WgFeCiaQto3Pip8BNzDGGtoXnZeyncmz7tQZXdpUr2RPss+/qLyU51VMWplIYUEnlvYooSxQXIqapM9z4VmVWqyhEkBQ5U8ofDlEP/fgujN/YPr19u/g6slJMvOLwrgWrEtoswrM4L+gfIsUFJ2RJ7SvL2Lb5JItFBSsrewK1iMQSdRiQqMzlOe1alSs1z+F4VHGbo1zVPAAfdTlCUMkdJap2OUt2/QvsEM99lwzZMio0qVVv0e0Btm1T7Po5WgBLUybYNpZKQ+AQ40Z8Dy3ayE5MgQUMd1uWb3wGHwv4+6bhg+2V0OkRU3Tuca0/rzfR60hJJLfEfwLAxBjk9ljQKL8Gwl+L+AXCgLgzI/F0QXM8AOrybfhGL3dCtpjR6+Tbg7awR7CGmlKCaV+LAd6SSTDsLQ0TKwIJ0R+jPHJWShiTDqUXhcGgwHIlEhAUiASFRn78e+73kjF7Ara+g/ebT/nBQ/7FTv+7/tDBImTBU+f1Np9HaHqTSB+0YJmxBUAe4mhsAB14Rx5pn3a6pn/72jbv/ncwTT7AXRReLe/39R/z9DSNZ/QusQcSXQZFf6vcrOoxXkCZtVn6opZXvfYyKckStg5bCwtYzU13RSTzumJIhYWhmTnpdxr9S/wf92dnFmG9sasqP+dBaxRTSY/8OqL2PZ2VjOJlh4xqF6FL87EquJ1Pj7l7NzDPC6mp3xqOSK8imdBG3qHQbEs/CsCx8PvaQrYYNbmTc45AIfy/iGK/m9zPfx7OfflZUDfsduHu2FbSa3wXfebay8uAz3UbQKARUYudZsiPYx7POg2n2bfdm6moZLyzNKPhTPT9jXRlt3jpO5VG5OJZLtwvwwlyCPPDDkTr/AY1gUOrHgheZL8Bt8DzzORD0shKJGNXW0howUS179mwDiLAxEej7EthXApHBb+u/rgN7/cxP2nU+7+HFivS/lLzT32P96/eb3a7fq2OYOs9hT0cGl3l6Hij79z88NxcnyVv6tyCHydP/qPs2EJ2mC52oDD5F5z0TCn8Hv3Pr+G5xLs5uccF1br9TZD2ZQXhGlgqObf9lsvrzL///7CJFk+/G4trRIGvrINTROSIwi/dFVbBxRKqBM23v6ByUaS6g8x2JFBI4OYTEWbjYRmg5UjYWxSEXvNV81ELVXXkYRgbnGBN+FS54tgBw7aPSUGF4cRCD2nme9lSNbWWBfF/eJw9cg1mwiWNZWRgeLmcTSsTJZYJWsk5kFRvPoONCGm1yvMxe8huSatXRlzK9pdzkercf9bZcMvxw8mQ2qadHAkDpgQBgejLnvuepe6Hjxli2pjx+85CTZaiy03dpEAzUEzw6/YOrfl6lVkcCkjSMDGjawMiQNjSkjDSSAtTVNxx0k3QJvkNCvA1Nn4owtsUyudxMzMYkusaNi1oFBlmhaKCV/Z2gcct6Pqb2thERtvZmPvo76ur5LR8Ag+WtksvuAOToAG7m23G3Iea2viqFTzW7/9C2wO64/Xp4bU9GBLLQAaBcy9GssswZRI7JngY0sa5+Esc7+Ipz+g9p4Xyq1HAiPQJJ3qdbuRYyGQIV6+YMypjdEpI90KhSSyNdebb2qc7tc1T5eF3LsBFGGo+2uO/CffZa42jXE1VPmTPogDpubxOeh0CivpajjbU0sqkd1yktKW6iBAUru5g7wjSuZDqwfqILTKuENzq0V6Qz+4bPJDzkA83oBQMjckxmlUnMbkFG7oFqO7nCm4eUsxc5hlVkTvrew+NpzOkWEqJ7fnA38sJVjCjIKPJAGtCuuM1eC41GxTzGLqBndv0gwSc1gmgwwnCZH2LAHemo6T452FhLS5RRRx53tHTnm/AWAeSwwMxEimqIVEnC2DG5VHtgHp4t0qFjRi+hlaShN2JmjFp0yXWuY3nZ02VEoovZmPZOU6tAcZY2nvAfa5F2rJNdMLdaiGF9YpJlSfb6TxOt8DDRXWPCsGBU2SA7P+qiPj7qPgngMAwNRPAYT62muywI0JYCcSnCu/dFT5udl9GmXVbCTcJFwfUSKVSFUhCbNoFqwDqx0ZvPuWBeEkHJlBytUsQRrkzEwLTNecJFEE9jDojUT51pRzrI+1u8QbkgMMIODEgMOTTJEa60rsLTMJX6qV5YVctBLaylIk00Z4/zmUwhi4mRirTtlZIc8UHPyxGhnUCGZGS6ZwK+Jr1Q/2ztkUCA917udhZJ4cchvTWxWLpBoyy1wFm0hyhE7k64+T4F8Vc95lHuk7P7D2aZO8ThqoUlcGDp74LVXFCUVfodKA2n1fRA19BTwvmFci16uKeHJLuPpyRyDqZLd2oZCNWpzNoa57on2PeJ0tTH3wDbWN/nKbM3/RuCNVJgOu3UzJpgmPKZ/w/tSw/iw0eaX8v3H8I45c7qk44o1rrInFER293hGP4rrQccL92ZiI/1r+rgM4wr55UDKslR19/CUGE6AOQuMmevBfdqLRRF7CKiN3N+eideROExIsGSQ4TViXRR439JRWyspdnVz0JR7tKc1wcDBBcu+P/vsGd/0/VfAb6+ic4BfrmSnxnjWn2lM0ADAWDw3cIG/cjoyfRbwWhc660EruMxhhzmcV5gHa9xnNep2c1mTD30qfqcfC0rbW/Hl+xnF78pc7kan1WsZjsvbX22O53HmAJndccPXAAYb337B3Bm094N2ss1+PWwNzp5A401b8NsjdV7O77boG6qfR2TsV28XmvNxzoBomPUGQMDBh/4IQ43vJnj3Ziu5Y+9K+0VneufdWqMG+rKmyuunV71ERbczOVBJzfv/ZCyVczu6g9s3Bvx0pta8beVvQXccAMAAAA=) format('woff2');}</style><radialGradient id="fogL" cx="20%" cy="50%" r="40%"><stop offset="0" stop-color="#3a3742" stop-opacity=".35"/><stop offset="1" stop-opacity="0"/></radialGradient>
+<radialGradient id="fogR" cx="80%" cy="50%" r="40%"><stop offset="0" stop-color="#322f3a" stop-opacity=".32"/><stop offset="1" stop-opacity="0"/></radialGradient>
+<radialGradient id="vig" cx="50%" cy="50%" r="70%"><stop offset=".45" stop-opacity="0"/><stop offset="1" stop-opacity=".9"/></radialGradient>
+<linearGradient id="blood" x1="0" x2="1"><stop offset="0" stop-color="#3a0006" stop-opacity=".6"/><stop offset=".5" stop-color="#c41e3a"/><stop offset="1" stop-color="#3a0006" stop-opacity=".6"/></linearGradient>
+<linearGradient id="ruleL" x1="0" x2="1"><stop offset="0" stop-color="#3a0006" stop-opacity="0"/><stop offset="1" stop-color="#c41e3a"/></linearGradient>
+<linearGradient id="ruleR" x1="0" x2="1"><stop offset="0" stop-color="#c41e3a"/><stop offset="1" stop-color="#3a0006" stop-opacity="0"/></linearGradient>
+<filter id="rough" x="-10%" y="-50%" width="120%" height="200%"><feTurbulence type="fractalNoise" baseFrequency="0.03 0.08" numOctaves="3" seed="7"/><feDisplacementMap in="SourceGraphic" scale="10"/></filter>
+<filter id="glow" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="6"/></filter></defs>
+<rect width="1200" height="150" fill="#000"/>
+<rect width="1200" height="150" fill="url(#fogL)"/><rect width="1200" height="150" fill="url(#fogR)"/>
+<g fill="#fff"><circle cx="673" cy="44" r="0.9" opacity="0.7"/><circle cx="108" cy="24" r="0.4" opacity="0.5"/><circle cx="128" cy="135" r="0.5" opacity="0.3"/><circle cx="186" cy="117" r="0.9" opacity="0.3"/><circle cx="502" cy="29" r="0.9" opacity="0.3"/><circle cx="1168" cy="37" r="0.5" opacity="0.7"/><circle cx="136" cy="107" r="0.4" opacity="0.3"/><circle cx="105" cy="40" r="0.7" opacity="0.5"/><circle cx="305" cy="144" r="0.4" opacity="0.7"/><circle cx="641" cy="52" r="0.4" opacity="0.7"/><circle cx="1179" cy="54" r="0.7" opacity="0.3"/><circle cx="1131" cy="22" r="0.4" opacity="0.7"/><circle cx="431" cy="133" r="0.9" opacity="0.5"/><circle cx="963" cy="122" r="0.7" opacity="0.5"/><circle cx="518" cy="52" r="0.5" opacity="0.3"/><circle cx="1186" cy="82" r="0.9" opacity="0.5"/><circle cx="929" cy="79" r="0.4" opacity="0.3"/><circle cx="1058" cy="113" r="0.5" opacity="0.5"/><circle cx="321" cy="131" r="0.9" opacity="0.3"/><circle cx="168" cy="86" r="0.7" opacity="0.7"/><circle cx="727" cy="133" r="0.9" opacity="0.3"/><circle cx="201" cy="75" r="0.9" opacity="0.7"/><circle cx="143" cy="21" r="0.7" opacity="0.7"/><circle cx="922" cy="78" r="0.9" opacity="0.7"/><circle cx="720" cy="11" r="0.9" opacity="0.5"/><circle cx="354" cy="35" r="0.9" opacity="0.3"/><circle cx="456" cy="79" r="0.5" opacity="0.7"/><circle cx="517" cy="107" r="0.9" opacity="0.5"/><circle cx="175" cy="48" r="0.9" opacity="0.5"/><circle cx="1135" cy="77" r="0.5" opacity="0.5"/><circle cx="1136" cy="77" r="0.9" opacity="0.5"/><circle cx="789" cy="65" r="0.5" opacity="0.3"/><circle cx="370" cy="44" r="0.5" opacity="0.7"/><circle cx="487" cy="9" r="0.9" opacity="0.7"/><circle cx="383" cy="73" r="0.7" opacity="0.3"/><circle cx="308" cy="113" r="0.7" opacity="0.7"/><circle cx="1169" cy="87" r="0.5" opacity="0.7"/><circle cx="1065" cy="19" r="0.9" opacity="0.7"/><circle cx="1155" cy="106" r="0.9" opacity="0.5"/><circle cx="817" cy="32" r="0.9" opacity="0.7"/><circle cx="830" cy="21" r="0.5" opacity="0.3"/><circle cx="437" cy="118" r="0.5" opacity="0.3"/><circle cx="706" cy="19" r="0.4" opacity="0.3"/><circle cx="1170" cy="44" r="0.4" opacity="0.5"/><circle cx="62" cy="24" r="0.5" opacity="0.7"/><circle cx="780" cy="44" r="0.7" opacity="0.5"/><circle cx="755" cy="127" r="0.4" opacity="0.3"/><circle cx="1009" cy="125" r="0.9" opacity="0.5"/><circle cx="648" cy="27" r="0.5" opacity="0.3"/><circle cx="711" cy="73" r="0.9" opacity="0.7"/><circle cx="340" cy="138" r="0.4" opacity="0.3"/><circle cx="1091" cy="98" r="0.5" opacity="0.7"/><circle cx="1122" cy="12" r="0.7" opacity="0.7"/><circle cx="196" cy="72" r="0.7" opacity="0.3"/><circle cx="738" cy="63" r="0.7" opacity="0.7"/><circle cx="466" cy="55" r="0.5" opacity="0.5"/><circle cx="474" cy="57" r="0.9" opacity="0.5"/><circle cx="69" cy="13" r="0.7" opacity="0.5"/><circle cx="540" cy="55" r="0.7" opacity="0.5"/><circle cx="725" cy="99" r="0.4" opacity="0.3"/><circle cx="219" cy="64" r="0.9" opacity="0.3"/><circle cx="701" cy="58" r="0.9" opacity="0.7"/><circle cx="13" cy="128" r="0.7" opacity="0.7"/><circle cx="183" cy="36" r="0.9" opacity="0.7"/><circle cx="418" cy="128" r="0.5" opacity="0.5"/><circle cx="690" cy="28" r="0.9" opacity="0.5"/><circle cx="832" cy="27" r="0.5" opacity="0.3"/><circle cx="270" cy="13" r="0.5" opacity="0.7"/><circle cx="963" cy="43" r="0.9" opacity="0.7"/><circle cx="727" cy="45" r="0.5" opacity="0.3"/><circle cx="59" cy="114" r="1.5"><animate attributeName="opacity" values=".15;.95;.15" dur="4.4s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="315" cy="67" r="1"><animate attributeName="opacity" values=".15;.95;.15" dur="4.8s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="545" cy="39" r="1.3"><animate attributeName="opacity" values=".15;.95;.15" dur="4.0s" begin="2.3s" repeatCount="indefinite"/></circle><circle cx="697" cy="45" r="1.5"><animate attributeName="opacity" values=".15;.95;.15" dur="3.8s" begin="0.4s" repeatCount="indefinite"/></circle><circle cx="754" cy="126" r="1.3"><animate attributeName="opacity" values=".15;.95;.15" dur="4.4s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="1088" cy="65" r="1.5"><animate attributeName="opacity" values=".15;.95;.15" dur="3.1s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="1075" cy="14" r="1.3"><animate attributeName="opacity" values=".15;.95;.15" dur="4.7s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="336" cy="34" r="1"><animate attributeName="opacity" values=".15;.95;.15" dur="3.9s" begin="2.2s" repeatCount="indefinite"/></circle><circle cx="1169" cy="19" r="1.3"><animate attributeName="opacity" values=".15;.95;.15" dur="4.4s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="1018" cy="112" r="1"><animate attributeName="opacity" values=".15;.95;.15" dur="4.9s" begin="0.2s" repeatCount="indefinite"/></circle><circle cx="421" cy="47" r="1"><animate attributeName="opacity" values=".15;.95;.15" dur="4.7s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="87" cy="109" r="1"><animate attributeName="opacity" values=".15;.95;.15" dur="3.9s" begin="1.8s" repeatCount="indefinite"/></circle></g>
+<rect width="1200" height="150" fill="url(#vig)"/>
+<g stroke="#3a0006" fill="none" opacity=".6"><path d="M 14 14 v 26 M 14 14 h 26"/><path d="M 1186 14 v 26 M 1186 14 h -26"/>
+<path d="M 14 136 v -26 M 14 136 h 26"/><path d="M 1186 136 v -26 M 1186 136 h -26"/></g>
+<rect x="388" y="54" width="424" height="26" fill="url(#blood)" filter="url(#rough)" opacity=".35">
+  <animate attributeName="opacity" values=".25;.45;.25" dur="4.5s" repeatCount="indefinite"/></rect>
+<g stroke="#3a0006" stroke-width="1.2">
+  <line x1="150" y1="66" x2="372" y2="66" stroke="url(#ruleL)"/><line x1="828" y1="66" x2="1050" y2="66" stroke="url(#ruleR)"/></g>
+<g fill="#c41e3a">
+  <path d="M 372 60 l 6 6 l -6 6 l -6 -6 z"><animate attributeName="opacity" values=".6;1;.6" dur="3.5s" repeatCount="indefinite"/></path>
+  <path d="M 828 60 l 6 6 l -6 6 l -6 -6 z"><animate attributeName="opacity" values=".6;1;.6" dur="3.5s" repeatCount="indefinite"/></path>
+</g>
+<circle r="2.2" fill="#ff2a4a"><animateMotion dur="6s" repeatCount="indefinite" path="M 150 66 L 360 66"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.8;1" dur="6s" repeatCount="indefinite"/></circle>
+<circle r="2.2" fill="#ff2a4a"><animateMotion dur="6s" repeatCount="indefinite" path="M 1050 66 L 840 66"/>
+  <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.2;.8;1" dur="6s" repeatCount="indefinite"/></circle>
+<text x="606.0" y="86" font-family="hero-title" font-size="54" fill="#c41e3a" xml:space="preserve" letter-spacing="12" text-anchor="middle" filter="url(#glow)" opacity=".45">亚历山大大帝</text>
+<text x="606.0" y="86" font-family="hero-title" font-size="54" fill="#d4ccc0" xml:space="preserve" letter-spacing="12" text-anchor="middle">亚历山大大帝<animate attributeName="opacity" values=".88;1;.88" dur="6s" repeatCount="indefinite"/></text>
+<clipPath id="type0"><rect x="250.0" y="100" width="0" height="40"><animate attributeName="width" values="0.0;16.3;32.6;48.8;65.1;81.4;97.7;114.0;130.2;146.5;162.8;179.1;195.4;211.6;227.9;244.2;260.5;276.8;293.0;309.3;325.6;341.9;358.2;374.4;390.7;407.0;423.3;439.6;455.8;472.1;488.4;504.7;521.0;537.2;553.5;569.8;586.1;602.4;618.6;634.9;651.2;667.5;683.8;700.0;683.8;667.5;651.2;634.9;618.6;602.4;586.1;569.8;553.5;537.2;521.0;504.7;488.4;472.1;455.8;439.6;423.3;407.0;390.7;374.4;358.2;341.9;325.6;309.3;293.0;276.8;260.5;244.2;227.9;211.6;195.4;179.1;162.8;146.5;130.2;114.0;97.7;81.4;65.1;48.8;32.6;16.3;0.0" keyTimes="0.0000;0.0242;0.0286;0.0329;0.0373;0.0417;0.0460;0.0504;0.0548;0.0591;0.0635;0.0679;0.0722;0.0766;0.0810;0.0853;0.0897;0.0940;0.0984;0.1028;0.1071;0.1115;0.1159;0.1202;0.1246;0.1290;0.1333;0.1377;0.1421;0.1464;0.1508;0.1552;0.1595;0.1639;0.1683;0.1726;0.1770;0.1813;0.1857;0.1901;0.1944;0.1988;0.2032;0.2075;0.2468;0.2484;0.2500;0.2516;0.2532;0.2548;0.2563;0.2579;0.2595;0.2611;0.2627;0.2643;0.2659;0.2675;0.2690;0.2706;0.2722;0.2738;0.2754;0.2770;0.2786;0.2802;0.2817;0.2833;0.2849;0.2865;0.2881;0.2897;0.2913;0.2929;0.2944;0.2960;0.2976;0.2992;0.3008;0.3024;0.3040;0.3056;0.3071;0.3087;0.3103;0.3119;0.3135" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/></rect></clipPath>
+<g opacity="1"><animate attributeName="opacity" values="1;0" keyTimes="0;0.3333" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+  <g clip-path="url(#type0)"><text x="250.0" y="129" font-family="hero-tag" font-size="22" fill="#e0344f" xml:space="preserve">cross-platform apps · .net · swift · kotlin</text></g>
+  <rect x="250.0" y="110" width="11" height="24" fill="#e0344f"><animate attributeName="x" values="254.0;270.3;286.5;302.8;319.1;335.4;351.7;367.9;384.2;400.5;416.8;433.1;449.3;465.6;481.9;498.2;514.5;530.7;547.0;563.3;579.6;595.9;612.1;628.4;644.7;661.0;677.3;693.5;709.8;726.1;742.4;758.7;774.9;791.2;807.5;823.8;840.1;856.3;872.6;888.9;905.2;921.5;937.7;954.0;937.7;921.5;905.2;888.9;872.6;856.3;840.1;823.8;807.5;791.2;774.9;758.7;742.4;726.1;709.8;693.5;677.3;661.0;644.7;628.4;612.1;595.9;579.6;563.3;547.0;530.7;514.5;498.2;481.9;465.6;449.3;433.1;416.8;400.5;384.2;367.9;351.7;335.4;319.1;302.8;286.5;270.3;254.0" keyTimes="0.0000;0.0242;0.0286;0.0329;0.0373;0.0417;0.0460;0.0504;0.0548;0.0591;0.0635;0.0679;0.0722;0.0766;0.0810;0.0853;0.0897;0.0940;0.0984;0.1028;0.1071;0.1115;0.1159;0.1202;0.1246;0.1290;0.1333;0.1377;0.1421;0.1464;0.1508;0.1552;0.1595;0.1639;0.1683;0.1726;0.1770;0.1813;0.1857;0.1901;0.1944;0.1988;0.2032;0.2075;0.2468;0.2484;0.2500;0.2516;0.2532;0.2548;0.2563;0.2579;0.2595;0.2611;0.2627;0.2643;0.2659;0.2675;0.2690;0.2706;0.2722;0.2738;0.2754;0.2770;0.2786;0.2802;0.2817;0.2833;0.2849;0.2865;0.2881;0.2897;0.2913;0.2929;0.2944;0.2960;0.2976;0.2992;0.3008;0.3024;0.3040;0.3056;0.3071;0.3087;0.3103;0.3119;0.3135" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;.15;.15" keyTimes="0;.5;.5;1" dur=".9s" repeatCount="indefinite"/></rect>
+</g>
+<clipPath id="type1"><rect x="258.1" y="100" width="0" height="40"><animate attributeName="width" values="0.0;16.3;32.6;48.8;65.1;81.4;97.7;114.0;130.2;146.5;162.8;179.1;195.4;211.6;227.9;244.2;260.5;276.8;293.0;309.3;325.6;341.9;358.2;374.4;390.7;407.0;423.3;439.6;455.8;472.1;488.4;504.7;521.0;537.2;553.5;569.8;586.1;602.4;618.6;634.9;651.2;667.5;683.8;667.5;651.2;634.9;618.6;602.4;586.1;569.8;553.5;537.2;521.0;504.7;488.4;472.1;455.8;439.6;423.3;407.0;390.7;374.4;358.2;341.9;325.6;309.3;293.0;276.8;260.5;244.2;227.9;211.6;195.4;179.1;162.8;146.5;130.2;114.0;97.7;81.4;65.1;48.8;32.6;16.3;0.0" keyTimes="0.0000;0.3575;0.3619;0.3663;0.3706;0.3750;0.3794;0.3837;0.3881;0.3925;0.3968;0.4012;0.4056;0.4099;0.4143;0.4187;0.4230;0.4274;0.4317;0.4361;0.4405;0.4448;0.4492;0.4536;0.4579;0.4623;0.4667;0.4710;0.4754;0.4798;0.4841;0.4885;0.4929;0.4972;0.5016;0.5060;0.5103;0.5147;0.5190;0.5234;0.5278;0.5321;0.5365;0.5817;0.5833;0.5849;0.5865;0.5881;0.5897;0.5913;0.5929;0.5944;0.5960;0.5976;0.5992;0.6008;0.6024;0.6040;0.6056;0.6071;0.6087;0.6103;0.6119;0.6135;0.6151;0.6167;0.6183;0.6198;0.6214;0.6230;0.6246;0.6262;0.6278;0.6294;0.6310;0.6325;0.6341;0.6357;0.6373;0.6389;0.6405;0.6421;0.6437;0.6452;0.6468" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.3333;0.6667" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+  <g clip-path="url(#type1)"><text x="258.1" y="129" font-family="hero-tag" font-size="22" fill="#e0344f" xml:space="preserve">test frameworks for mobile, desktop &amp; apis</text></g>
+  <rect x="258.1" y="110" width="11" height="24" fill="#e0344f"><animate attributeName="x" values="262.1;278.4;294.7;311.0;327.2;343.5;359.8;376.1;392.4;408.6;424.9;441.2;457.5;473.8;490.0;506.3;522.6;538.9;555.2;571.4;587.7;604.0;620.3;636.6;652.8;669.1;685.4;701.7;718.0;734.2;750.5;766.8;783.1;799.4;815.6;831.9;848.2;864.5;880.8;897.0;913.3;929.6;945.9;929.6;913.3;897.0;880.8;864.5;848.2;831.9;815.6;799.4;783.1;766.8;750.5;734.2;718.0;701.7;685.4;669.1;652.8;636.6;620.3;604.0;587.7;571.4;555.2;538.9;522.6;506.3;490.0;473.8;457.5;441.2;424.9;408.6;392.4;376.1;359.8;343.5;327.2;311.0;294.7;278.4;262.1" keyTimes="0.0000;0.3575;0.3619;0.3663;0.3706;0.3750;0.3794;0.3837;0.3881;0.3925;0.3968;0.4012;0.4056;0.4099;0.4143;0.4187;0.4230;0.4274;0.4317;0.4361;0.4405;0.4448;0.4492;0.4536;0.4579;0.4623;0.4667;0.4710;0.4754;0.4798;0.4841;0.4885;0.4929;0.4972;0.5016;0.5060;0.5103;0.5147;0.5190;0.5234;0.5278;0.5321;0.5365;0.5817;0.5833;0.5849;0.5865;0.5881;0.5897;0.5913;0.5929;0.5944;0.5960;0.5976;0.5992;0.6008;0.6024;0.6040;0.6056;0.6071;0.6087;0.6103;0.6119;0.6135;0.6151;0.6167;0.6183;0.6198;0.6214;0.6230;0.6246;0.6262;0.6278;0.6294;0.6310;0.6325;0.6341;0.6357;0.6373;0.6389;0.6405;0.6421;0.6437;0.6452;0.6468" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;.15;.15" keyTimes="0;.5;.5;1" dur=".9s" repeatCount="indefinite"/></rect>
+</g>
+<clipPath id="type2"><rect x="355.8" y="100" width="0" height="40"><animate attributeName="width" values="0.0;16.3;32.6;48.8;65.1;81.4;97.7;114.0;130.2;146.5;162.8;179.1;195.4;211.6;227.9;244.2;260.5;276.8;293.0;309.3;325.6;341.9;358.2;374.4;390.7;407.0;423.3;439.6;455.8;472.1;488.4;472.1;455.8;439.6;423.3;407.0;390.7;374.4;358.2;341.9;325.6;309.3;293.0;276.8;260.5;244.2;227.9;211.6;195.4;179.1;162.8;146.5;130.2;114.0;97.7;81.4;65.1;48.8;32.6;16.3;0.0" keyTimes="0.0000;0.6909;0.6952;0.6996;0.7040;0.7083;0.7127;0.7171;0.7214;0.7258;0.7302;0.7345;0.7389;0.7433;0.7476;0.7520;0.7563;0.7607;0.7651;0.7694;0.7738;0.7782;0.7825;0.7869;0.7913;0.7956;0.8000;0.8044;0.8087;0.8131;0.8175;0.9341;0.9357;0.9373;0.9389;0.9405;0.9421;0.9437;0.9452;0.9468;0.9484;0.9500;0.9516;0.9532;0.9548;0.9563;0.9579;0.9595;0.9611;0.9627;0.9643;0.9659;0.9675;0.9690;0.9706;0.9722;0.9738;0.9754;0.9770;0.9786;0.9802" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/></rect></clipPath>
+<g opacity="0"><animate attributeName="opacity" values="0;1;0" keyTimes="0;0.6667;1.0000" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+  <g clip-path="url(#type2)"><text x="355.8" y="129" font-family="hero-tag" font-size="22" fill="#e0344f" xml:space="preserve">automate it once — never again</text></g>
+  <rect x="355.8" y="110" width="11" height="24" fill="#e0344f"><animate attributeName="x" values="359.8;376.1;392.4;408.6;424.9;441.2;457.5;473.8;490.0;506.3;522.6;538.9;555.2;571.4;587.7;604.0;620.3;636.6;652.8;669.1;685.4;701.7;718.0;734.2;750.5;766.8;783.1;799.4;815.6;831.9;848.2;831.9;815.6;799.4;783.1;766.8;750.5;734.2;718.0;701.7;685.4;669.1;652.8;636.6;620.3;604.0;587.7;571.4;555.2;538.9;522.6;506.3;490.0;473.8;457.5;441.2;424.9;408.6;392.4;376.1;359.8" keyTimes="0.0000;0.6909;0.6952;0.6996;0.7040;0.7083;0.7127;0.7171;0.7214;0.7258;0.7302;0.7345;0.7389;0.7433;0.7476;0.7520;0.7563;0.7607;0.7651;0.7694;0.7738;0.7782;0.7825;0.7869;0.7913;0.7956;0.8000;0.8044;0.8087;0.8131;0.8175;0.9341;0.9357;0.9373;0.9389;0.9405;0.9421;0.9437;0.9452;0.9468;0.9484;0.9500;0.9516;0.9532;0.9548;0.9563;0.9579;0.9595;0.9611;0.9627;0.9643;0.9659;0.9675;0.9690;0.9706;0.9722;0.9738;0.9754;0.9770;0.9786;0.9802" calcMode="discrete" dur="12.6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;1;.15;.15" keyTimes="0;.5;.5;1" dur=".9s" repeatCount="indefinite"/></rect>
+</g>
 </svg>

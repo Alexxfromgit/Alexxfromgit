@@ -6,7 +6,6 @@ Internal notes for `README.md` and `assets/`, kept out of those files themselves
 
 `README.md` renders several sections via third-party badge/widget services with no local fallback. If any of these go down or get rate-limited, the affected section shows a broken image with no fallback and nothing flags it:
 
-- Animated tagline: `readme-typing-svg.demolab.com`
 - Profile badges row (profile views, followers, stars, repo-count): `komarev.com`, `img.shields.io`
 - "GitHub in Numbers": `github-profile-summary-cards.vercel.app`, `streak-stats.demolab.com`
 - "Thought of the Day": `quotes-github-readme.vercel.app`
@@ -18,12 +17,44 @@ The trophy (`github-profile-trophy.vercel.app`) and contribution-graph (`github-
 
 ## Tech Stack
 
-The Tech Stack badges are hand-curated. They were last rebuilt on 2026-10-04 from the repos with real commit activity in the preceding 12 months: .NET/MAUI/WinUI apps, MCP servers, native iOS (SwiftUI) and Android (Compose) apps, Cloudflare Workers sites, Java/.NET test frameworks, and Rust. Many older repos show a 2026-05-09/10 `pushedAt` that is only a bulk metadata touch-up, not real work. Some tools have no shields.io logo (PowerShell, TestNG, NUnit, FlaUI, WinAppDriver, SpecFlow, REST Assured, WireMock, Allure, Multi-Agent Pipelines, COM Automation), so their badges are text-only on purpose. The About Me profile table repeats a subset of these as smaller `flat-square` badges, so update both together.
+The Tech Stack badges are hand-curated. They were last rebuilt on 2026-10-04 from the repos with real commit activity in the preceding 12 months: .NET/MAUI/WinUI apps, MCP servers, native iOS (SwiftUI) and Android (Compose) apps, Cloudflare Workers sites, Java/.NET test frameworks, and Rust. Many older repos show a 2026-05-09/10 `pushedAt` that is only a bulk metadata touch-up, not real work. Some tools have no shields.io logo (PowerShell, TestNG, NUnit, FlaUI, WinAppDriver, SpecFlow, REST Assured, WireMock, Allure, Multi-Agent Pipelines, COM Automation), so their badges are text-only on purpose. The Core Toolkit table (just before Tech Stack) repeats a subset of these as smaller `flat-square` badges, so update both together.
 
-## Featured Projects showcase
+## Page order and project showcase
 
-The Featured Projects image grid uses local social-preview JPGs in `assets/projects/`, hand-wired to repo URLs in `README.md`. Adding a repo means committing its preview image and adding a card manually. Each group ends with a `colspan="2"` card at `width="50%"` when it has an odd number of items, so it stays centered at the same size as the others.
+The page runs in this order:
+1. Slim hero banner.
+2. Badges row.
+3. Open Source (h2).
+4. Test Automation Frameworks (h2), followed by the "Earlier DevOps work" details block.
+5. Core Toolkit.
+6. Tech Stack.
+7. GitHub in Numbers.
+8. The `status-pulse.svg` heartbeat. It takes the place of the divider before Thought of the Day.
+9. Thought of the Day.
+10. The footer.
 
-## Hero banner CJK glyph risk
+There is no "Featured Projects" heading.
 
-`assets/hero-banner.svg` renders its main title as CJK text (亚历山大大帝) with a font stack of CJK-capable fonts ending in the generic `serif` fallback. On a viewer with none of the listed fonts installed, the glyphs can render as blank boxes — the generic fallback only guarantees *some* font is picked, not CJK glyph coverage. A full fix would require embedding or outlining a CJK font into the SVG.
+**Open Source** is a two-column chess-board: rows alternate `description card | cover` and `cover | description card`. It mirrors the Open Source area of the studio site (`xenvaultinteractive-com/lib/projects.ts`); the names, summaries, platforms and stacks are copied from there, so update both together.
+- Covers are `assets/projects/<slug>-cover.jpg`, copied from `xenvaultinteractive-com/public/projects/<slug>.jpg` (1200×600).
+- Description cards are `assets/projects/<slug>-card.svg` (1200×600, the same 2:1 ratio as the covers, so rows line up). Each card is drawn in its own project's fonts and colours. They are generated: edit `scripts/build-project-cards.py` and rerun it (`pip install fonttools brotli`, then `python scripts/build-project-cards.py`). Do not hand-edit the SVGs. Fonts are subset and embedded as base64 WOFF2, because GitHub renders README images with no access to web fonts. Source fonts and their OFL licenses are in `scripts/fonts/`.
+- The cards deliberately leave out the project name, because the cover art next to each card already shows it. A card leads with its summary instead:
+  - A large headline in the project's display font, built with `Face.headline()`, with one phrase picked out in the accent colour.
+  - A smaller detail line under the headline.
+  - The animated platform row at the bottom.
+
+  The card's `alt` text still starts with the project name, for screen readers.
+- The cards display at about 430px wide in the README, so keep summary text at 36px or larger and detail text at 26px or larger in card units.
+- The cards animate with SVG SMIL (`<animate>`, `<animateMotion>`, `<animateTransform>`), the same approach as `hero-banner.svg`. These animations keep running when GitHub shows the SVG as an `<img>`; CSS and JavaScript are not an option there. Headless Chrome screenshots only show frame 0. To check a later frame, embed the SVG with `<object>` and call `pauseAnimations()` and then `setCurrentTime(t)` on its document element.
+- Card text uses `xml:space="preserve"`, so `Face.width()` measurements match what renders. Without it, SVG collapses double spaces and anything positioned after the text lands too far right.
+- An odd number of projects needs no special handling: the last row is simply a normal row.
+
+**Test Automation Frameworks** uses local social-preview JPGs in `assets/projects/`, hand-wired to repo URLs. It is a 2×2 grid; if the count becomes odd, end with a `colspan="2"` card whose image is `width="50%"` so it stays centred at the same size.
+
+## Hero banner
+
+`assets/hero-banner.svg` is generated by `hero()` in `scripts/build-project-cards.py`; do not hand-edit it. It is a slim 1200×150 strip showing 亚历山大大帝 with a typed tagline underneath. The tagline lines live in `TAGLINES` and are typed and erased by SMIL. This replaced the `readme-typing-svg.demolab.com` widget.
+
+Both fonts are embedded, so the title no longer depends on CJK fonts being installed on the viewer's machine:
+- `scripts/fonts/NotoSerifSC-Bold-title-subset.ttf` holds only the glyphs 亚历山大帝. It was cut from the 25 MB Noto Serif SC variable font. Changing the title text means re-subsetting from the full font, which is downloaded from `google/fonts` under `ofl/notoserifsc`.
+- The tagline uses Major Mono Display, which has no `◆` glyph. Use `·` as the separator.
